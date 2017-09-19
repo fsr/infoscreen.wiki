@@ -8,7 +8,7 @@ Download [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/
 2.  Copy `installer-config.txt` into `/` of the SD-Card  
 3.  Connect the pi to the internet and power it up. The script will install the system  
 
-The last Step may take some time (ETA 90 Minutes)
+If you are using the net image, the last Step may take some time (ETA 90 Minutes)
 
 ## Configuration
 Congratulations! You have successfully installed the Raspbian image! Now it's time to configure it. Therefore, log in as `root` at infoscreen.ifsr.de (you may use the IP instead of the hostname if there is an old Infoscreen instance still running). The password is `fsrberry`, as usual. You can also attach a screen and a keyboard to the Pi and do the configuration there.
