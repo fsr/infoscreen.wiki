@@ -88,7 +88,7 @@ sudo pip3 install -r requirements.txt
 This final steps are needed to autostart everything and configure the lightdm
 ```
 sudo cp deployment/infoscreen /etc/init.d/
-sudo update-rc.d enable infoscreen
+sudo update-rc.d infoscreen enable
 sudo ./deployment/lightdm.sh
 sudo ./deployment/cron.sh
 ```
