@@ -3,8 +3,8 @@
 Installing the Base System is pretty easy and can be done in three simple steps:  
 
 1.  Download the [latest release](https://github.com/debian-pi/raspbian-ua-netinst/releases/latest) of the [raspbian-ua-netinst](https://github.com/debian-pi/raspbian-ua-netinst) and flash it to the SD-Card  
-**OR**
-1. Download [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/) and flash it to the SD-Card.
+**OR**  
+Download [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/) and flash it to the SD-Card.
 2.  Copy `installer-config.txt` into `/` of the SD-Card  
 3.  Connect the pi to the internet and power it up. The script will install the system  
 
