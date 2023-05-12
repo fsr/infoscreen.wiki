@@ -1,5 +1,2 @@
-Welcome to the Infoscreen wiki!
-
-You can use the fully configured Image from /home/fsr/infoscreen.
-
-If you want to set up a complete new Image have a look at the Installation part.
+Steht im FSR internen Wiki
+https://wiki.ifsr.de/fsr/index.php/Infoscreen
